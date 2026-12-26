@@ -4,7 +4,7 @@
 
 Kostenlose **Vorlagen für Zeitung, Schülerzeitung, Gemeindebrief, Newsletter, Preisliste und Flyer** in sechs Sprachen. Maße in Millimetern, Schwarz plus eine Farbe, Schriften liegen bei.
 
-[**Vorlage hochladen und Zeitung online erstellen →**](https://gazetify.nsju.org.ua/de/) · [Kreuzworträtsel-Generator](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.de.md)
+[**Vorlage hochladen und Zeitung online erstellen →**](https://gazetify.nsju.org.ua/de/) · [Kreuzworträtsel-Generator](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.de.md)
 
 | Vorlage | Format, mm | Deutsch | English | Українська | Русский | Polski | Français |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Namen, Daten, Texte und Fotos in den Vorlagen sind Platzhalter: Setzen Sie Ihre 
 
 Echte Ausgaben vom Januar 2027. Seite anklicken, um das PDF zu öffnen.
 
-<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-sovetchitsa-ru-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-pensionnaya-uk-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-moi-lita-uk-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Moi lita" width="270"></a>
+<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-sovetchitsa-ru-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-pensionnaya-uk-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-moi-lita-uk-01.webp" alt="Echte Zeitungen, gemacht mit Gazetify: Moi lita" width="270"></a>
 
 ## So benutzen Sie eine Vorlage
 
@@ -34,7 +34,7 @@ Echte Ausgaben vom Januar 2027. Seite anklicken, um das PDF zu öffnen.
 
 Oder die HTML-Datei ändern und in Chrome als PDF speichern (Ränder: keine, Hintergrundgrafiken: an). Seiten nach Änderungen in `src/` neu bauen: `npm i && npx playwright install chromium && npm run build`.
 
-[Zeitungsformate](https://github.com/DanikVR/gazetify/blob/main/docs/newspaper-sizes.md) · [Prüfliste vor dem Druck](https://github.com/DanikVR/gazetify/blob/main/docs/print-checklist.md)
+[Zeitungsformate](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/newspaper-sizes.md) · [Prüfliste vor dem Druck](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/print-checklist.md)
 
 ## Entwicklung und Anpassung nach Ihren Wünschen
 

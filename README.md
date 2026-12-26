@@ -4,7 +4,7 @@
 
 Free printable templates for a **newspaper, school newspaper, church bulletin, newsletter, price list and brochure** in six languages. Sizes in millimetres, black plus one colour, fonts included.
 
-[**Upload a template and make your newspaper online →**](https://gazetify.nsju.org.ua/en/) · [Crossword generator](https://github.com/DanikVR/crossword-sudoku-nonogram)
+[**Upload a template and make your newspaper online →**](https://gazetify.nsju.org.ua/en/) · [Crossword generator](https://github.com/DanikVR/crossword-sudoku-nonogram-generator)
 
 | Template | Size, mm | English | Українська | Русский | Polski | Deutsch | Français |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ The names, dates, stories and photos in the blanks are placeholders: put in your
 
 Real January 2027 issues. Click a page to open the PDF.
 
-<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-sovetchitsa-ru-01.webp" alt="Real newspapers made in Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-pensionnaya-uk-01.webp" alt="Real newspapers made in Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-moi-lita-uk-01.webp" alt="Real newspapers made in Gazetify: Moi lita" width="270"></a>
+<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-sovetchitsa-ru-01.webp" alt="Real newspapers made in Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-pensionnaya-uk-01.webp" alt="Real newspapers made in Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-moi-lita-uk-01.webp" alt="Real newspapers made in Gazetify: Moi lita" width="270"></a>
 
 ## How to use a template
 
@@ -34,7 +34,7 @@ Real January 2027 issues. Click a page to open the PDF.
 
 Or edit the HTML file and print it to PDF from Chrome (margins: none, background graphics: on). To rebuild the pages after changing `src/`: `npm i && npx playwright install chromium && npm run build`.
 
-[Newspaper page sizes](https://github.com/DanikVR/gazetify/blob/main/docs/newspaper-sizes.md) · [What to check before print](https://github.com/DanikVR/gazetify/blob/main/docs/print-checklist.md)
+[Newspaper page sizes](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/newspaper-sizes.md) · [What to check before print](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/print-checklist.md)
 
 ## Development and custom work
 

@@ -4,7 +4,7 @@
 
 Безкоштовні **шаблони газети, шкільної газети, парафіяльного листка, інформаційного листка, прайсу та буклета** шістьма мовами. Розміри в міліметрах, чорна й одна кольорова фарба, шрифти додано.
 
-[**Завантажити шаблон і створити газету онлайн →**](https://gazetify.nsju.org.ua/) · [Генератор кросвордів](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.uk.md)
+[**Завантажити шаблон і створити газету онлайн →**](https://gazetify.nsju.org.ua/) · [Генератор кросвордів](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.uk.md)
 
 | Шаблон | Розмір, мм | Українська | English | Русский | Polski | Deutsch | Français |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 
 Справжні номери за січень 2027 року. Натисніть на сторінку, щоб відкрити PDF.
 
-<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-sovetchitsa-ru-01.webp" alt="Справжні газети, зроблені в Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-pensionnaya-uk-01.webp" alt="Справжні газети, зроблені в Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-moi-lita-uk-01.webp" alt="Справжні газети, зроблені в Gazetify: Moi lita" width="270"></a>
+<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-sovetchitsa-ru-01.webp" alt="Справжні газети, зроблені в Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-pensionnaya-uk-01.webp" alt="Справжні газети, зроблені в Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-moi-lita-uk-01.webp" alt="Справжні газети, зроблені в Gazetify: Moi lita" width="270"></a>
 
 ## Як користуватися шаблоном
 
@@ -34,7 +34,7 @@
 
 Або виправте файл HTML і збережіть його в PDF з Chrome (поля: немає, фонова графіка: увімкнено). Зібрати сторінки після змін у `src/`: `npm i && npx playwright install chromium && npm run build`.
 
-[Формати газет](https://github.com/DanikVR/gazetify/blob/main/docs/newspaper-sizes.md) · [Що перевірити перед друком](https://github.com/DanikVR/gazetify/blob/main/docs/print-checklist.md)
+[Формати газет](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/newspaper-sizes.md) · [Що перевірити перед друком](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/print-checklist.md)
 
 ## Розробка й доопрацювання під ваші завдання
 

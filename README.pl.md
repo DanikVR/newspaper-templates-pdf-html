@@ -4,7 +4,7 @@
 
 Darmowe **szablony gazety, gazetki szkolnej, gazetki parafialnej, biuletynu, cennika i ulotki** w sześciu językach. Wymiary w milimetrach, czerń i jeden kolor, czcionki w zestawie.
 
-[**Wgraj szablon i zrób gazetę online →**](https://gazetify.nsju.org.ua/pl/) · [Generator krzyżówek](https://github.com/DanikVR/crossword-sudoku-nonogram/blob/main/README.pl.md)
+[**Wgraj szablon i zrób gazetę online →**](https://gazetify.nsju.org.ua/pl/) · [Generator krzyżówek](https://github.com/DanikVR/crossword-sudoku-nonogram-generator/blob/main/README.pl.md)
 
 | Szablon | Rozmiar, mm | Polski | English | Українська | Русский | Deutsch | Français |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Nazwy, daty, teksty i zdjęcia w szablonach są przykładowe: wstaw własne.
 
 Prawdziwe numery ze stycznia 2027. Kliknij stronę, aby otworzyć PDF.
 
-<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-sovetchitsa-ru-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-pensionnaya-uk-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify/main/media/real-moi-lita-uk-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Moi lita" width="270"></a>
+<a href="https://gazetify.nsju.org.ua/welcome/pdf/sovetchitsa-ru.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-sovetchitsa-ru-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Sovetchitsa" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/pensionnaya-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-pensionnaya-uk-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Pensiina hazeta" width="270"></a> <a href="https://gazetify.nsju.org.ua/welcome/pdf/moi-lita-uk.pdf"><img src="https://raw.githubusercontent.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/main/media/real-moi-lita-uk-01.webp" alt="Prawdziwe gazety zrobione w Gazetify: Moi lita" width="270"></a>
 
 ## Jak użyć szablonu
 
@@ -34,7 +34,7 @@ Prawdziwe numery ze stycznia 2027. Kliknij stronę, aby otworzyć PDF.
 
 Możesz też zmienić plik HTML i zapisać go jako PDF z Chrome (marginesy: brak, grafika w tle: włączona). Ponowne zbudowanie stron po zmianach w `src/`: `npm i && npx playwright install chromium && npm run build`.
 
-[Formaty gazet](https://github.com/DanikVR/gazetify/blob/main/docs/newspaper-sizes.md) · [Co sprawdzić przed drukiem](https://github.com/DanikVR/gazetify/blob/main/docs/print-checklist.md)
+[Formaty gazet](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/newspaper-sizes.md) · [Co sprawdzić przed drukiem](https://github.com/DanikVR/gazetify-newspaper-layout-pdf-mcp-server/blob/main/docs/print-checklist.md)
 
 ## Programowanie i zmiany na zamówienie
 
