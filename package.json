@@ -1,0 +1,14 @@
+{
+  "name": "newspaper-templates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free newspaper templates to print: school newspaper, church bulletin, newsletter, price list, brochure. PDF and HTML in 6 languages.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
